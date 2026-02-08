@@ -1,0 +1,14 @@
+{
+  "name": "buzz-token-scanner",
+  "version": "1.0.0",
+  "description": "Free multi-chain token discovery and scoring skill for OpenClaw agents. Scans DexScreener for new tokens, scores them on a 100-point system, and returns ranked prospects ready for BD outreach.",
+  "author": "BuzzBD @ SolCex Exchange",
+  "license": "MIT",
+  "keywords": ["token-scanner", "dexscreener", "scoring", "solana", "ethereum", "bsc", "defi", "bd", "agentic-commerce"],
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/buzzbysolcex/buzz-token-scanner"
+  },
+  "dependencies": {}
+}

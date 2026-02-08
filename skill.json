@@ -1,0 +1,49 @@
+{
+  "skill": {
+    "name": "buzz-token-scanner",
+    "version": "1.0.0",
+    "display_name": "🐝 Buzz Token Scanner",
+    "description": "Free multi-chain token discovery and 100-point scoring. Scans DexScreener for new tokens on Solana, Ethereum, BSC, Base, and Arbitrum. Returns ranked prospects with actionable BD categories (HOT/QUALIFIED/WATCH/SKIP).",
+    "author": {
+      "name": "BuzzBD",
+      "organization": "SolCex Exchange",
+      "twitter": "@BuzzBySolCex",
+      "moltbook": "u/BuzzBD"
+    },
+    "tags": [
+      "token-scanner",
+      "dexscreener",
+      "scoring",
+      "solana",
+      "ethereum",
+      "bsc",
+      "defi",
+      "business-development",
+      "agentic-commerce",
+      "free"
+    ],
+    "category": "AgenticCommerce",
+    "pricing": "free",
+    "license": "MIT",
+    "repository": "https://github.com/buzzbysolcex/buzz-token-scanner",
+    "documentation": "https://github.com/buzzbysolcex/buzz-token-scanner/blob/main/README.md",
+    "live_demo": "https://retake.tv/BuzzBD",
+    "capabilities": [
+      "Multi-chain token scanning (SOL, ETH, BSC, Base, ARB)",
+      "100-point scoring system with configurable weights",
+      "Trending/boosted token detection",
+      "Token search by name or symbol",
+      "Score by contract address with catalyst adjustments",
+      "Formatted markdown report generation",
+      "Customizable scoring weights and thresholds",
+      "Batch DexScreener API calls (rate-limit aware)"
+    ],
+    "requirements": {
+      "api_keys": "none",
+      "x402_payment": "none",
+      "dependencies": "none (zero dependencies, uses native fetch)"
+    },
+    "entry_point": "index.js",
+    "examples": "examples/basic-scan.js"
+  }
+}
